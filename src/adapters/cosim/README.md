@@ -7,3 +7,5 @@ The job supplies its analog sources, digital bench, and loop settings. PDK model
 The verdict comes from parsed measurements and digital findings, not the tool exit code. Missing samples or tool failures remain failures or NOT_RUN with a reason. The adapter currently composes its digital half through HdlSimAdapter.
 
 See the [SEAM-COSIM report](../../../docs/work/SEAM-COSIM/report.md) for qualification evidence and known limits.
+
+FIXME: This is completely backwards. See xschem's d_cosim method as a reference for cosim, except let's make it more automatic.
